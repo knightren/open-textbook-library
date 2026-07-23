@@ -2,7 +2,7 @@
 
 一个基于 [TeachBooks](https://github.com/TeachBooks/template) 的中文开放电子教科书书架。目前已创建数学、语文、英语三个学科共 16 本书的入口和目录骨架，其中包括《SAT 数学》；《初中数学》包含“有理数”互动示例。
 
-在线阅读：[https://knightren.github.io/open-textbook-library/](https://knightren.github.io/open-textbook-library/)
+在线阅读：[https://knightren.github.io/open-textbook-library/main/](https://knightren.github.io/open-textbook-library/main/)
 
 ## 内容原则
 

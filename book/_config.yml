@@ -8,7 +8,7 @@ execute:
 
 html:
   use_multitoc_numbering: true
-  baseurl: https://knightren.github.io/open-textbook-library
+  baseurl: https://knightren.github.io/open-textbook-library/main
   extra_footer: >-
     <p>开放教材馆 · 原创内容示例，不复制受版权保护的教材原文、插图或版式。</p>
 
@@ -18,7 +18,7 @@ sphinx:
   config:
     language: zh_CN
     html_title: 开放教材馆｜中小学开放电子教科书
-    html_baseurl: https://knightren.github.io/open-textbook-library
+    html_baseurl: https://knightren.github.io/open-textbook-library/main
     html_static_path: ["_static"]
     html_css_files: ["custom.css"]
     html_js_files: ["practice.js"]
