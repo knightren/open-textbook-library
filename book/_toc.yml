@@ -1,0 +1,34 @@
+format: jb-book
+root: intro
+
+parts:
+  - caption: 数学书架
+    chapters:
+      - file: books/primary-math
+      - file: books/junior-math
+        sections:
+          - file: chapter1/positive-negative
+          - file: chapter1/number-line
+          - file: chapter1/absolute-value
+          - file: chapter1/practice
+      - file: books/zhongkao-math
+      - file: books/senior-math
+      - file: books/gaokao-math
+      - file: books/sat-math
+  - caption: 语文书架
+    chapters:
+      - file: books/primary-chinese
+      - file: books/junior-chinese
+      - file: books/zhongkao-chinese
+      - file: books/senior-chinese
+      - file: books/gaokao-chinese
+  - caption: 英语书架
+    chapters:
+      - file: books/primary-english
+      - file: books/junior-english
+      - file: books/zhongkao-english
+      - file: books/senior-english
+      - file: books/gaokao-english
+  - caption: 关于
+    chapters:
+      - file: about

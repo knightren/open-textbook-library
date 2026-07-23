@@ -1,0 +1,51 @@
+title: 开放教材馆
+author: 开放教材馆示例项目，基于 TeachBooks 构建，内容采用 CC BY 4.0 许可
+copyright: "2026"
+only_build_toc_files: true
+
+execute:
+  execute_notebooks: "off"
+
+html:
+  use_multitoc_numbering: true
+  baseurl: https://knightren.github.io/open-textbook-library
+  extra_footer: >-
+    <p>开放教材馆 · 原创内容示例，不复制受版权保护的教材原文、插图或版式。</p>
+
+sphinx:
+  extra_extensions:
+    - teachbooks_favourites
+  config:
+    language: zh_CN
+    html_title: 开放教材馆｜中小学开放电子教科书
+    html_baseurl: https://knightren.github.io/open-textbook-library
+    html_static_path: ["_static"]
+    html_css_files: ["custom.css"]
+    html_js_files: ["practice.js"]
+    html_theme_options:
+      home_page_in_toc: true
+      logo:
+        text: 开放教材馆
+      repository_url: https://github.com/knightren/open-textbook-library
+      repository_branch: main
+      path_to_docs: book
+      use_edit_page_button: true
+      use_repository_button: true
+      use_issues_button: true
+      show_navbar_depth: 2
+      navigation_with_keys: true
+      announcement: "开放教材馆 · 数学、语文、英语"
+    html_show_copyright: false
+    mathjax3_config:
+      chtml:
+        mtextInheritFont: true
+
+parse:
+  myst_enable_extensions:
+    - colon_fence
+    - dollarmath
+    - linkify
+    - substitution
+    - tasklist
+  myst_url_schemes: [mailto, http, https]
+  myst_links_external_new_tab: true
